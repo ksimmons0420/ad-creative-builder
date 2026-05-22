@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+phase2-final/
+phase1-renders/
+*.zip
+.DS_Store

@@ -1,0 +1,54 @@
+{
+  "_doc": "Copy this to <project>/configs.json. One block per creative. Positions/sizes are FRACTIONS of the Phase-1 render's W/H (resolution-independent). Headline/subhead/stats/boxes/pills text is LITERAL — what you type is what ships (spelling guaranteed). 'base' = filename in phase1-renders/. 'id' = output filename. The 5 examples below show every element type — delete the ones you don't need.",
+
+  "creatives": [
+
+    {
+      "_comment": "STATS layout (Concept A style): headline + checkmark stat row/grid. text_color light => auto drop-shadow; dark => no shadow.",
+      "id": "example_stats_9x16", "base": "example_9x16.png",
+      "text_color": "#FCFAF0", "accent_color": "#FCFAF0", "center_x": 0.5,
+      "headline": {"text": "It's Not a Protein Powder. It's Four.", "weight": "heavy", "size": 0.075, "y": 0.155, "max_width": 0.84, "line_spacing": 1.06},
+      "stats": {"items": ["25g protein", "6g+ fiber", "26 vitamins & minerals", "adaptogens"], "weight": "demibold", "size": 0.036, "gap_below": 0.055, "columns": 2, "col_gap": 0.06, "row_gap": 0.045, "check_size": 0.032, "check_pad": 0.016}
+    },
+
+    {
+      "_comment": "SUBHEAD layout (Concept B style): headline + subhead, no stats. Use 'color' for a separate subhead color. gap_below keeps spacing consistent.",
+      "id": "example_subhead_9x16", "base": "example_b_9x16.png",
+      "text_color": "#6F0A07", "center_x": 0.5,
+      "headline": {"text": "One Scoop Replaces Your Morning Shelf.", "weight": "heavy", "size": 0.064, "y": 0.15, "max_width": 0.86, "line_spacing": 1.06},
+      "subhead": {"text": "The all-in-one that finally agreed with my stomach.", "weight": "demibold", "size": 0.033, "gap_below": 0.04, "max_width": 0.82, "color": "#340202"}
+    },
+
+    {
+      "_comment": "BOXES layout (Concept C style): headline + filled callout boxes floated at fractional x/y centers around the product.",
+      "id": "example_boxes_9x16", "base": "example_c_9x16.png",
+      "text_color": "#FCFAF0", "center_x": 0.5,
+      "headline": {"text": "Physician-Formulated. Actually Tastes Good.", "weight": "heavy", "size": 0.054, "y": 0.14, "max_width": 0.86, "line_spacing": 1.05},
+      "boxes": {"weight": "demibold", "size": 0.029, "pad_x": 0.026, "pad_y": 0.016, "radius": 0.5, "fill": "#FCFAF0", "text_color": "#6F0A07",
+        "items": [
+          {"text": "25g protein", "x": 0.25, "y": 0.37},
+          {"text": "6g+ fiber", "x": 0.75, "y": 0.37},
+          {"text": "26 vitamins & minerals", "x": 0.31, "y": 0.59},
+          {"text": "clinically-studied pre + probiotics", "x": 0.62, "y": 0.71}
+        ]}
+    },
+
+    {
+      "_comment": "PILLS layout (Concept D / IM8 style): split panel. Product on one half (in the render), headline + outlined pills on the cream panel. center_x = panel center; pills auto-center on it.",
+      "id": "example_pills_9x16", "base": "example_d_9x16.png",
+      "text_color": "#6F0A07", "center_x": 0.76,
+      "headline": {"text": "Every Nutrient Your Body Counts On.", "weight": "heavy", "size": 0.042, "y": 0.15, "max_width": 0.42, "line_spacing": 1.08},
+      "pills": {"weight": "demibold", "size": 0.026, "y": 0.4, "gap": 0.018, "pad_x": 0.022, "pad_y": 0.014, "outline": "#6F0A07", "text_color": "#340202", "outline_w": 0.0045,
+        "items": ["25g Plant Protein", "Solnul® Prebiotic", "Quatrefolic® Folate", "Magnesium", "Adaptogens", "Digestive Enzymes"]}
+    },
+
+    {
+      "_comment": "SHADOW override example: force shadow off (or on). Normally auto: light text => on, dark text => off. dx/dy/blur are fractions of W.",
+      "id": "example_shadow_override", "base": "example_9x16.png",
+      "text_color": "#FCFAF0", "center_x": 0.5,
+      "shadow": {"enabled": true, "color": "#000000", "opacity": 0.55, "dx": 0.0025, "dy": 0.0038, "blur": 0.006},
+      "headline": {"text": "Headline here.", "weight": "heavy", "size": 0.07, "y": 0.15, "max_width": 0.84, "line_spacing": 1.06}
+    }
+
+  ]
+}
